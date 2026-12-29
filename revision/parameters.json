@@ -1,0 +1,44 @@
+{
+  "N3": {
+    "learning_rate": 0.005,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "N4": {
+    "learning_rate": 0.005,
+    "hidden_size": 128,
+    "num_layers": 2,
+    "dropout": 0.3
+  },
+  "N5": {
+    "learning_rate": 0.01,
+    "hidden_size": 32,
+    "num_layers": 3,
+    "dropout": 0.2
+  },
+  "N6": {
+    "learning_rate": 0.01,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "N7": {
+    "learning_rate": 0.005,
+    "hidden_size": 32,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "N8": {
+    "learning_rate": 0.01,
+    "hidden_size": 64,
+    "num_layers": 3,
+    "dropout": 0.2
+  },
+  "N9": {
+    "learning_rate": 0.005,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "dropout": 0.1
+  }
+}
