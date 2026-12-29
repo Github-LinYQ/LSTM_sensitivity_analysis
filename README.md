@@ -1,6 +1,6 @@
 # When relative sensitivity misleads: diagnosing deep-learning dissolved oxygen models during estuarine hypoxia
 
-The [revision directory](revision/) contains the scripts, model settings and aggregate results for the revised manuscript. It corresponds to the supplementary archive `05_Supplementary_data_and_code.zip`.
+The [revision directory](revision/) contains the scripts, model settings and aggregate results for the revised manuscript.
 
 ## Reproduce figures from the summaries
 
@@ -18,5 +18,3 @@ The [19 CSV files](revision/results/) contain aggregate results (Data S1–S19).
 ## Access and version information
 
 Reproducing the full analysis requires authorized access to the monitoring records. The raw records, four-hour exports, revised hourly input tensors, individual predictions and trained weights are excluded. Run training only in a separate working copy because it replaces output files.
-
-The notebooks and NPZ files at the repository root belong to an earlier exploratory analysis. They predate the revised quality screening and training-only seasonal adjustment and cannot reproduce the revised results.
